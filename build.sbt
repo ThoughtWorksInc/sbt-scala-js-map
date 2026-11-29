@@ -19,7 +19,7 @@ startYear := Some(2016)
 
 addSbtPlugin("org.scala-js" % "sbt-scalajs" % "1.23.0")
 
-libraryDependencies += "org.eclipse.jgit" % "org.eclipse.jgit" % "6.10.1.202505221210-r"
+libraryDependencies += "org.eclipse.jgit" % "org.eclipse.jgit" % "7.8.1.202611041320-r"
 
 scriptedBufferLog := false
 
